@@ -1,0 +1,284 @@
+
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ */
+
+.wp-block-telex-dual-slider {
+	position: relative;
+	width: 100%;
+	max-width: 100%;
+	margin: 0 auto;
+
+	.slider-container {
+		position: relative;
+		overflow: hidden;
+		border-radius: 8px;
+		background: #fff;
+		box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+	}
+
+	.slider-wrapper {
+		position: relative;
+		width: 100%;
+		min-height: 400px;
+		transition: transform 0.5s ease-in-out;
+	}
+
+	.slide,
+	.review {
+		position: absolute;
+		top: 0;
+		left: 0;
+		width: 100%;
+		opacity: 0;
+		visibility: hidden;
+		transition: opacity 0.5s ease-in-out;
+		padding: 40px;
+
+		&.active {
+			opacity: 1;
+			visibility: visible;
+			position: relative;
+		}
+	}
+
+	// Standard Slider Styles
+	.standard-slider {
+		.slide {
+			display: flex;
+			flex-direction: column;
+			gap: 20px;
+
+			@media (min-width: 768px) {
+				flex-direction: row;
+				align-items: center;
+			}
+		}
+
+		.slide-image {
+			flex: 1;
+			
+			img {
+				width: 100%;
+				height: auto;
+				border-radius: 4px;
+				object-fit: cover;
+				max-height: 400px;
+			}
+		}
+
+		.slide-content {
+			flex: 1;
+			display: flex;
+			flex-direction: column;
+			gap: 15px;
+		}
+
+		.slide-title {
+			margin: 0;
+			font-weight: bold;
+			line-height: 1.2;
+			color: #1e1e1e;
+		}
+
+		.slide-text {
+			margin: 0;
+			line-height: 1.6;
+			color: #4a4a4a;
+		}
+
+		.slide-button {
+			display: inline-block;
+			padding: 12px 24px;
+			color: #fff;
+			text-decoration: none;
+			font-weight: 500;
+			transition: opacity 0.3s ease;
+			border: none;
+			cursor: pointer;
+			text-align: center;
+			max-width: max-content;
+
+			&:hover {
+				opacity: 0.9;
+			}
+		}
+	}
+
+	// Review Slider Styles
+	.review-slider {
+		.review {
+			display: flex;
+			flex-direction: column;
+			gap: 30px;
+
+			&.author-position-beside {
+				@media (min-width: 768px) {
+					flex-direction: row;
+					align-items: flex-start;
+				}
+
+				.review-content {
+					flex: 2;
+				}
+
+				.review-author {
+					flex: 1;
+					flex-direction: column;
+					text-align: center;
+
+					.author-image {
+						margin: 0 auto 15px;
+					}
+				}
+			}
+
+			&.author-position-top {
+				.review-author {
+					flex-direction: row;
+					align-items: center;
+					gap: 15px;
+					order: -1;
+				}
+			}
+		}
+
+		.review-title {
+			margin: 0 0 15px;
+			font-weight: bold;
+			line-height: 1.2;
+			color: #1e1e1e;
+		}
+
+		.star-rating {
+			display: flex;
+			gap: 4px;
+			margin-bottom: 15px;
+
+			.star {
+				font-size: 20px;
+				color: #ddd;
+
+				&.filled {
+					color: #ffa500;
+				}
+			}
+		}
+
+		.review-text {
+			margin: 0;
+			line-height: 1.6;
+			color: #4a4a4a;
+			font-style: italic;
+		}
+
+		.review-author {
+			display: flex;
+			gap: 15px;
+			align-items: center;
+		}
+
+		.author-image {
+			width: 80px;
+			height: 80px;
+			border-radius: 50%;
+			object-fit: cover;
+			border: 3px solid #f0f0f0;
+		}
+
+		.author-info {
+			display: flex;
+			flex-direction: column;
+			gap: 5px;
+
+			.author-name {
+				font-weight: 600;
+				color: #1e1e1e;
+				font-size: 16px;
+			}
+
+			.author-position {
+				color: #666;
+				font-size: 14px;
+			}
+		}
+	}
+
+	// Navigation Controls
+	.slider-nav {
+		position: absolute;
+		top: 50%;
+		transform: translateY(-50%);
+		background: rgba(0, 0, 0, 0.5);
+		color: #fff;
+		border: none;
+		width: 40px;
+		height: 40px;
+		border-radius: 50%;
+		cursor: pointer;
+		font-size: 24px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		transition: background 0.3s ease;
+		z-index: 10;
+
+		&:hover {
+			background: rgba(0, 0, 0, 0.7);
+		}
+
+		&.prev {
+			left: 20px;
+		}
+
+		&.next {
+			right: 20px;
+		}
+	}
+
+	.slider-dots {
+		display: flex;
+		justify-content: center;
+		gap: 10px;
+		padding: 20px 0;
+
+		.dot {
+			width: 12px;
+			height: 12px;
+			border-radius: 50%;
+			background: #ddd;
+			border: none;
+			cursor: pointer;
+			transition: background 0.3s ease;
+			padding: 0;
+
+			&:hover,
+			&.active {
+				background: #0073aa;
+			}
+		}
+	}
+
+	// Responsive adjustments
+	@media (max-width: 767px) {
+		.slider-nav {
+			width: 35px;
+			height: 35px;
+			font-size: 20px;
+
+			&.prev {
+				left: 10px;
+			}
+
+			&.next {
+				right: 10px;
+			}
+		}
+
+		.slide,
+		.review {
+			padding: 20px;
+		}
+	}
+}

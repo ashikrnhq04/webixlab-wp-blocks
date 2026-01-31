@@ -1,0 +1,190 @@
+/*!*******************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/dynamic-slider/editor.scss ***!
+  \*******************************************************************************************************************************************************************************************************************************************************/
+/**
+ * The following styles get applied inside the editor only.
+ */
+.wp-block-telex-dual-slider .dual-slider-editor {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 20px;
+  background: #fff;
+}
+.wp-block-telex-dual-slider .slide-navigation,
+.wp-block-telex-dual-slider .review-navigation {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.wp-block-telex-dual-slider .slide-navigation button,
+.wp-block-telex-dual-slider .review-navigation button {
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+.wp-block-telex-dual-slider .slide-editor,
+.wp-block-telex-dual-slider .review-editor {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.wp-block-telex-dual-slider .slide-editor .components-base-control,
+.wp-block-telex-dual-slider .review-editor .components-base-control {
+  margin-bottom: 0;
+}
+.wp-block-telex-dual-slider .slide-editor .image-upload .image-preview,
+.wp-block-telex-dual-slider .review-editor .image-upload .image-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.wp-block-telex-dual-slider .slide-editor .image-upload .image-preview img,
+.wp-block-telex-dual-slider .review-editor .image-upload .image-preview img {
+  max-width: 300px;
+  height: auto;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+.wp-block-telex-dual-slider .slide-editor .slide-preview,
+.wp-block-telex-dual-slider .slide-editor .review-preview,
+.wp-block-telex-dual-slider .review-editor .slide-preview,
+.wp-block-telex-dual-slider .review-editor .review-preview {
+  border: 2px dashed #ddd;
+  border-radius: 4px;
+  padding: 30px;
+  margin-top: 20px;
+  background: #f9f9f9;
+}
+.wp-block-telex-dual-slider .slide-editor .slide-preview img,
+.wp-block-telex-dual-slider .slide-editor .review-preview img,
+.wp-block-telex-dual-slider .review-editor .slide-preview img,
+.wp-block-telex-dual-slider .review-editor .review-preview img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+.wp-block-telex-dual-slider .slide-editor .slide-preview h2,
+.wp-block-telex-dual-slider .slide-editor .slide-preview h3,
+.wp-block-telex-dual-slider .slide-editor .review-preview h2,
+.wp-block-telex-dual-slider .slide-editor .review-preview h3,
+.wp-block-telex-dual-slider .review-editor .slide-preview h2,
+.wp-block-telex-dual-slider .review-editor .slide-preview h3,
+.wp-block-telex-dual-slider .review-editor .review-preview h2,
+.wp-block-telex-dual-slider .review-editor .review-preview h3 {
+  margin: 0 0 15px;
+}
+.wp-block-telex-dual-slider .slide-editor .slide-preview p,
+.wp-block-telex-dual-slider .slide-editor .review-preview p,
+.wp-block-telex-dual-slider .review-editor .slide-preview p,
+.wp-block-telex-dual-slider .review-editor .review-preview p {
+  margin: 0 0 15px;
+  line-height: 1.6;
+}
+.wp-block-telex-dual-slider .slide-editor .slide-preview .cta-button,
+.wp-block-telex-dual-slider .slide-editor .review-preview .cta-button,
+.wp-block-telex-dual-slider .review-editor .slide-preview .cta-button,
+.wp-block-telex-dual-slider .review-editor .review-preview .cta-button {
+  display: inline-block;
+  padding: 12px 24px;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+.wp-block-telex-dual-slider .slide-editor .slide-preview .star-rating,
+.wp-block-telex-dual-slider .slide-editor .review-preview .star-rating,
+.wp-block-telex-dual-slider .review-editor .slide-preview .star-rating,
+.wp-block-telex-dual-slider .review-editor .review-preview .star-rating {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 15px;
+}
+.wp-block-telex-dual-slider .slide-editor .slide-preview .star-rating .star,
+.wp-block-telex-dual-slider .slide-editor .review-preview .star-rating .star,
+.wp-block-telex-dual-slider .review-editor .slide-preview .star-rating .star,
+.wp-block-telex-dual-slider .review-editor .review-preview .star-rating .star {
+  font-size: 20px;
+  color: #ddd;
+}
+.wp-block-telex-dual-slider .slide-editor .slide-preview .star-rating .star.filled,
+.wp-block-telex-dual-slider .slide-editor .review-preview .star-rating .star.filled,
+.wp-block-telex-dual-slider .review-editor .slide-preview .star-rating .star.filled,
+.wp-block-telex-dual-slider .review-editor .review-preview .star-rating .star.filled {
+  color: #ffa500;
+}
+.wp-block-telex-dual-slider .slide-editor .slide-preview.author-top .review-author,
+.wp-block-telex-dual-slider .slide-editor .review-preview.author-top .review-author,
+.wp-block-telex-dual-slider .review-editor .slide-preview.author-top .review-author,
+.wp-block-telex-dual-slider .review-editor .review-preview.author-top .review-author {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+.wp-block-telex-dual-slider .slide-editor .slide-preview.author-beside,
+.wp-block-telex-dual-slider .slide-editor .review-preview.author-beside,
+.wp-block-telex-dual-slider .review-editor .slide-preview.author-beside,
+.wp-block-telex-dual-slider .review-editor .review-preview.author-beside {
+  display: flex;
+  gap: 30px;
+}
+.wp-block-telex-dual-slider .slide-editor .slide-preview.author-beside .review-content,
+.wp-block-telex-dual-slider .slide-editor .review-preview.author-beside .review-content,
+.wp-block-telex-dual-slider .review-editor .slide-preview.author-beside .review-content,
+.wp-block-telex-dual-slider .review-editor .review-preview.author-beside .review-content {
+  flex: 2;
+}
+.wp-block-telex-dual-slider .slide-editor .slide-preview.author-beside .review-author,
+.wp-block-telex-dual-slider .slide-editor .review-preview.author-beside .review-author,
+.wp-block-telex-dual-slider .review-editor .slide-preview.author-beside .review-author,
+.wp-block-telex-dual-slider .review-editor .review-preview.author-beside .review-author {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.wp-block-telex-dual-slider .slide-editor .slide-preview .author-image,
+.wp-block-telex-dual-slider .slide-editor .review-preview .author-image,
+.wp-block-telex-dual-slider .review-editor .slide-preview .author-image,
+.wp-block-telex-dual-slider .review-editor .review-preview .author-image {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border: 3px solid #f0f0f0;
+}
+.wp-block-telex-dual-slider .slide-editor .slide-preview .author-info,
+.wp-block-telex-dual-slider .slide-editor .review-preview .author-info,
+.wp-block-telex-dual-slider .review-editor .slide-preview .author-info,
+.wp-block-telex-dual-slider .review-editor .review-preview .author-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.wp-block-telex-dual-slider .slide-editor .slide-preview .author-info strong,
+.wp-block-telex-dual-slider .slide-editor .review-preview .author-info strong,
+.wp-block-telex-dual-slider .review-editor .slide-preview .author-info strong,
+.wp-block-telex-dual-slider .review-editor .review-preview .author-info strong {
+  font-size: 16px;
+}
+.wp-block-telex-dual-slider .slide-editor .slide-preview .author-info span,
+.wp-block-telex-dual-slider .slide-editor .review-preview .author-info span,
+.wp-block-telex-dual-slider .review-editor .slide-preview .author-info span,
+.wp-block-telex-dual-slider .review-editor .review-preview .author-info span {
+  color: #666;
+  font-size: 14px;
+}
+.wp-block-telex-dual-slider .color-picker-wrapper {
+  margin-bottom: 20px;
+}
+.wp-block-telex-dual-slider .color-picker-wrapper p {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+.wp-block-telex-dual-slider .components-button.is-destructive {
+  margin-top: 10px;
+}

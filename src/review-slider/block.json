@@ -1,0 +1,76 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "webixlab/review-slider",
+	"version": "0.1.0",
+	"title": "Review Slider",
+	"category": "design",
+	"icon": "slides",
+	"description": "A versatile slider with review layouts.",
+	"example": {},
+	"attributes": {
+		"layoutType": {
+			"type": "string",
+			"default": "standard"
+		},
+		"slides": {
+			"type": "array",
+			"default": [
+				{
+					"id": 1,
+					"image": "",
+					"title": "Slide Title",
+					"content": "Slide content goes here.",
+					"buttonText": "Learn More",
+					"buttonUrl": ""
+				}
+			]
+		},
+		"reviews": {
+			"type": "array",
+			"default": [
+				{
+					"id": 1,
+					"title": "Great Experience",
+					"content": "This is an amazing product!",
+					"rating": 5,
+					"authorImage": "",
+					"authorName": "John Doe",
+					"authorPosition": "CEO, Company"
+				}
+			]
+		},
+		"titleFontSize": {
+			"type": "number",
+			"default": 32
+		},
+		"contentFontSize": {
+			"type": "number",
+			"default": 16
+		},
+		"buttonBackgroundColor": {
+			"type": "string",
+			"default": "#0073aa"
+		},
+		"buttonBorderRadius": {
+			"type": "number",
+			"default": 4
+		},
+		"authorImagePosition": {
+			"type": "string",
+			"default": "top"
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		]
+	},
+	"textdomain": "webixlab-review-slider",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js"
+}
